@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podpora – Techno</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Přejít na obsah</a>
+<header class="site-header" id="zacatek">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Techno – úvodní stránka">techno<span>.</span></a>
+    <nav class="main-nav" aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="index.html">Domů</a></li>
+        <li><a href="catalog.html">Katalog</a></li>
+        <li><a href="support.html" aria-current="page">Podpora</a></li>
+        <li><a href="about.html">O nás</a></li>
+      </ul>
+    </nav>
+    <a class="cart-link" href="checkout.html">
+      <span class="bag-icon" aria-hidden="true"></span> Košík
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="support-hero" aria-labelledby="support-title">
+    <img class="support-hero__image" src="assets/support-hero.png" alt="" width="1860" height="846">
+    <div class="container support-hero__inner">
+      <h1 id="support-title">Podpora Techno</h1>
+      <div class="support-search">
+        <label for="support-query">S čím potřebujete pomoct?</label>
+        <div class="support-search__field">
+          <span class="support-search__icon" aria-hidden="true"></span>
+          <input id="support-query" type="search" placeholder="Např. telefon se nenabíjí">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container support-faq" id="dotazy" aria-labelledby="support-faq-title">
+    <h2 id="support-faq-title">Nejčastější dotazy</h2>
+    <ul class="support-faq__grid">
+      <li class="support-faq__topic">Proč se můj telefon nenabíjí?</li>
+      <li class="support-faq__topic">Jak spáruji sluchátka přes Bluetooth?</li>
+      <li class="support-faq__topic">Jak přenesu data do nového telefonu?</li>
+      <li class="support-faq__topic">Jak aktualizuji telefon?</li>
+      <li class="support-faq__topic">Kde najdu technické parametry?</li>
+      <li class="support-faq__topic">Jak probíhá objednávka?</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__main">
+      <div class="site-footer__brand">
+        <a class="logo" href="index.html" aria-label="Techno – úvodní stránka">techno<span>.</span></a>
+        <p>Telefony, tablety a příslušenství.</p>
+      </div>
+
+      <nav class="site-footer__links" aria-label="Odkazy v patičce">
+        <section>
+          <h2>Produkty</h2>
+          <ul>
+            <li><a href="product.html#nova-x">Techno Ultra</a></li>
+            <li><a href="product.html#nova-fold">Techno Nova Fold</a></li>
+            <li><a href="product.html#pad-air">Techno Pad Air</a></li>
+            <li><a href="product.html#buds-air">Techno Buds Air</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Obchod</h2>
+          <ul>
+            <li><a href="catalog.html">Celý katalog</a></li>
+            <li><a href="index.html#home-promos-title">Akce a novinky</a></li>
+            <li><a href="checkout.html">Košík</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Podpora</h2>
+          <ul>
+            <li><a href="support.html">Centrum podpory</a></li>
+            <li><a href="support.html#dotazy">Nejčastější dotazy</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>O Techno</h2>
+          <ul>
+            <li><a href="about.html#pribeh">Příběh značky</a></li>
+            <li><a href="about.html#about-milestones-title">Milníky</a></li>
+            <li><a href="about.html#about-archive-title">Modely z archivu</a></li>
+          </ul>
+        </section>
+      </nav>
+    </div>
+
+    <div class="site-footer__bottom">
+      <small>© Techno</small>
+      <a href="#zacatek">Zpět nahoru <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

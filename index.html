@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Úvodní stránka – Techno</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Společná hlavička se stejnou navigací na všech stránkách. -->
+<a class="skip-link" href="#main">Přejít na obsah</a>
+<header class="site-header" id="zacatek">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Techno – úvodní stránka">techno<span>.</span></a>
+    <nav class="main-nav" aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="index.html" aria-current="page">Domů</a></li>
+        <li><a href="catalog.html">Katalog</a></li>
+        <li><a href="support.html">Podpora</a></li>
+        <li><a href="about.html">O nás</a></li>
+      </ul>
+    </nav>
+    <a class="cart-link" href="checkout.html">
+      <span class="bag-icon" aria-hidden="true"></span> Košík
+    </a>
+  </div>
+</header>
+<main id="main">
+  <section class="ultra-banner" aria-labelledby="ultra-title">
+    <div class="ultra-banner__text">
+      <h1 id="ultra-title">Techno Ultra</h1>
+      <p>Zachyťte okamžiky, které chcete prožít znovu.</p>
+      <a class="button ultra-banner__button" href="product.html#nova-x">
+        Detail produktu
+      </a>
+    </div>
+
+    <img src="assets/techno_ultra.png" alt="" width="1812" height="868">
+  </section>
+
+  <section class="container home-promos" aria-labelledby="home-promos-title">
+    <div class="home-promos__header">
+      <h2 id="home-promos-title">Akce a novinky</h2>
+      <a class="text-link" href="catalog.html">Celý katalog <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="home-promos__grid">
+      <article class="home-offer home-offer--bundle">
+        <div class="home-offer__copy">
+          <p class="eyebrow">Dárek k nákupu</p>
+          <h3>Sluchátka jako dárek</h3>
+          <p>K tabletu Techno Pad Air a powerbance Power 10K dostanete Buds Air zdarma.</p>
+          <div class="home-offer__actions">
+            <a class="button home-offer__button" href="checkout.html#pad-bundle">Zobrazit balíček</a>
+            <strong>9&nbsp;980 Kč</strong>
+          </div>
+        </div>
+        <img class="home-offer__image" src="assets/promo-pad-bundle.png"
+             alt="Techno Pad Air, Power 10K a Buds Air" width="1536" height="1024" loading="lazy">
+      </article>
+
+      <article class="home-offer home-offer--fold">
+        <div class="home-offer__copy">
+          <p class="eyebrow">Skládací telefon</p>
+          <h3>Techno Nova Fold</h3>
+          <p>Rozložte telefon a získejte víc místa pro práci i zábavu.</p>
+          <div class="home-offer__actions">
+            <a class="button home-offer__button" href="product.html#nova-fold">Prohlédnout Nova Fold</a>
+          </div>
+        </div>
+        <img class="home-offer__image" src="assets/promo-nova-fold.png"
+             alt="Techno Nova Fold ve složené a rozložené podobě" width="1536" height="1024" loading="lazy">
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__main">
+      <div class="site-footer__brand">
+        <a class="logo" href="index.html" aria-label="Techno – úvodní stránka">techno<span>.</span></a>
+        <p>Telefony, tablety a příslušenství.</p>
+      </div>
+
+      <nav class="site-footer__links" aria-label="Odkazy v patičce">
+        <section>
+          <h2>Produkty</h2>
+          <ul>
+            <li><a href="product.html#nova-x">Techno Ultra</a></li>
+            <li><a href="product.html#nova-fold">Techno Nova Fold</a></li>
+            <li><a href="product.html#pad-air">Techno Pad Air</a></li>
+            <li><a href="product.html#buds-air">Techno Buds Air</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Obchod</h2>
+          <ul>
+            <li><a href="catalog.html">Celý katalog</a></li>
+            <li><a href="index.html#home-promos-title">Akce a novinky</a></li>
+            <li><a href="checkout.html">Košík</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Podpora</h2>
+          <ul>
+            <li><a href="support.html">Centrum podpory</a></li>
+            <li><a href="support.html#dotazy">Nejčastější dotazy</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>O Techno</h2>
+          <ul>
+            <li><a href="about.html#pribeh">Příběh značky</a></li>
+            <li><a href="about.html#about-milestones-title">Milníky</a></li>
+            <li><a href="about.html#about-archive-title">Modely z archivu</a></li>
+          </ul>
+        </section>
+      </nav>
+    </div>
+
+    <div class="site-footer__bottom">
+      <small>© Techno</small>
+      <a href="#zacatek">Zpět nahoru <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

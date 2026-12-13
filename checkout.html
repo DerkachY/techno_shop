@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Košík – Techno</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Společná hlavička se stejnou navigací na všech stránkách. -->
+<a class="skip-link" href="#main">Přejít na obsah</a>
+<header class="site-header" id="zacatek">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Techno – úvodní stránka">techno<span>.</span></a>
+    <nav class="main-nav" aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="index.html">Domů</a></li>
+        <li><a href="catalog.html">Katalog</a></li>
+        <li><a href="support.html">Podpora</a></li>
+        <li><a href="about.html">O nás</a></li>
+      </ul>
+    </nav>
+    <a class="cart-link" href="checkout.html" aria-current="page">
+      <span class="bag-icon" aria-hidden="true"></span> Košík
+    </a>
+  </div>
+</header>
+<main id="main" class="container main-content checkout-page">
+  <nav class="breadcrumbs" aria-label="Drobečková navigace"><a href="index.html">Domů</a><span aria-hidden="true">/</span><span aria-current="page">Košík</span></nav>
+  <div class="page-heading">
+    <h1>Košík</h1>
+    <p class="checkout-instructions">Vyplňte kontaktní údaje a zkontrolujte obsah košíku.</p>
+  </div>
+  <!-- Fragment odkazu vybere obsah košíku pomocí :target. Bez fragmentu se zobrazí prázdný košík. -->
+  <div class="checkout-views">
+    <section class="checkout-view checkout-empty checkout-panel" id="prazdny-kosik" aria-labelledby="empty-cart-title">
+      <h2 id="empty-cart-title">Košík je prázdný</h2>
+      <a class="button button-primary" href="catalog.html">Přejít do katalogu</a>
+    </section>
+
+<div class="checkout-view" id="demo-cart">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-demo-cart">
+      <h2 id="order-demo-cart">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="demo-cart-first">Jméno<input id="demo-cart-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="demo-cart-last">Příjmení<input id="demo-cart-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="demo-cart-email">E-mail<input id="demo-cart-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="demo-cart-phone">Telefonní číslo<input id="demo-cart-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>25 480 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-demo-cart">
+      <h2 id="basket-demo-cart">Košík</h2><p class="muted">2 produkty</p>
+      <ul class="basket-list">
+        <li><img src="assets/nova-ultra.png" alt="" width="1536" height="1024"><div><a href="product.html#nova-x">Techno Ultra</a><small>1 ks</small></div><strong>22 990 Kč</strong></li>
+<li><img src="assets/buds-air.png" alt="" width="1536" height="1024"><div><a href="product.html#buds-air">Techno Buds Air</a><small>1 ks</small></div><strong>2 490 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>25 480 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>25 480 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="nova-x">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-nova-x">
+      <h2 id="order-nova-x">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="nova-x-first">Jméno<input id="nova-x-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="nova-x-last">Příjmení<input id="nova-x-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="nova-x-email">E-mail<input id="nova-x-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="nova-x-phone">Telefonní číslo<input id="nova-x-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>22 990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-nova-x">
+      <h2 id="basket-nova-x">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/nova-ultra.png" alt="" width="1536" height="1024"><div><a href="product.html#nova-x">Techno Ultra</a><small>1 ks</small></div><strong>22 990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>22 990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>22 990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="nova-air">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-nova-air">
+      <h2 id="order-nova-air">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="nova-air-first">Jméno<input id="nova-air-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="nova-air-last">Příjmení<input id="nova-air-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="nova-air-email">E-mail<input id="nova-air-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="nova-air-phone">Telefonní číslo<input id="nova-air-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>12 990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-nova-air">
+      <h2 id="basket-nova-air">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/nova-air.png" alt="" width="1536" height="1024"><div><a href="product.html#nova-air">Techno Nova Air</a><small>1 ks</small></div><strong>12 990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>12 990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>12 990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="nova-lite">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-nova-lite">
+      <h2 id="order-nova-lite">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="nova-lite-first">Jméno<input id="nova-lite-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="nova-lite-last">Příjmení<input id="nova-lite-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="nova-lite-email">E-mail<input id="nova-lite-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="nova-lite-phone">Telefonní číslo<input id="nova-lite-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>6 990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-nova-lite">
+      <h2 id="basket-nova-lite">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/nova-lite.png" alt="" width="1536" height="1024"><div><a href="product.html#nova-lite">Techno Nova Lite</a><small>1 ks</small></div><strong>6 990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>6 990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>6 990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="nova-fold">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-nova-fold">
+      <h2 id="order-nova-fold">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="nova-fold-first">Jméno<input id="nova-fold-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="nova-fold-last">Příjmení<input id="nova-fold-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="nova-fold-email">E-mail<input id="nova-fold-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="nova-fold-phone">Telefonní číslo<input id="nova-fold-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>32 990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-nova-fold">
+      <h2 id="basket-nova-fold">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/nova-fold.png" alt="" width="1536" height="1024"><div><a href="product.html#nova-fold">Techno Nova Fold</a><small>1 ks</small></div><strong>32 990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>32 990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>32 990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="nova-mini">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-nova-mini">
+      <h2 id="order-nova-mini">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="nova-mini-first">Jméno<input id="nova-mini-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="nova-mini-last">Příjmení<input id="nova-mini-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="nova-mini-email">E-mail<input id="nova-mini-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="nova-mini-phone">Telefonní číslo<input id="nova-mini-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>9 990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-nova-mini">
+      <h2 id="basket-nova-mini">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/nova-mini.png" alt="" width="1536" height="1024"><div><a href="product.html#nova-mini">Techno Nova Mini</a><small>1 ks</small></div><strong>9 990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>9 990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>9 990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="pad-pro">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-pad-pro">
+      <h2 id="order-pad-pro">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="pad-pro-first">Jméno<input id="pad-pro-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="pad-pro-last">Příjmení<input id="pad-pro-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="pad-pro-email">E-mail<input id="pad-pro-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="pad-pro-phone">Telefonní číslo<input id="pad-pro-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>15 990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-pad-pro">
+      <h2 id="basket-pad-pro">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/pad-pro.png" alt="" width="1536" height="1024"><div><a href="product.html#pad-pro">Techno Pad Pro</a><small>1 ks</small></div><strong>15 990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>15 990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>15 990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="pad-air">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-pad-air">
+      <h2 id="order-pad-air">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="pad-air-first">Jméno<input id="pad-air-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="pad-air-last">Příjmení<input id="pad-air-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="pad-air-email">E-mail<input id="pad-air-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="pad-air-phone">Telefonní číslo<input id="pad-air-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>8 990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-pad-air">
+      <h2 id="basket-pad-air">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/pad-air.png" alt="" width="1536" height="1024"><div><a href="product.html#pad-air">Techno Pad Air</a><small>1 ks</small></div><strong>8 990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>8 990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>8 990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="pad-mini">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-pad-mini">
+      <h2 id="order-pad-mini">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="pad-mini-first">Jméno<input id="pad-mini-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="pad-mini-last">Příjmení<input id="pad-mini-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="pad-mini-email">E-mail<input id="pad-mini-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="pad-mini-phone">Telefonní číslo<input id="pad-mini-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>4 990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-pad-mini">
+      <h2 id="basket-pad-mini">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/pad-mini.png" alt="" width="1536" height="1024"><div><a href="product.html#pad-mini">Techno Pad Mini</a><small>1 ks</small></div><strong>4 990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>4 990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>4 990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="sound-pro">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-sound-pro">
+      <h2 id="order-sound-pro">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="sound-pro-first">Jméno<input id="sound-pro-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="sound-pro-last">Příjmení<input id="sound-pro-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="sound-pro-email">E-mail<input id="sound-pro-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="sound-pro-phone">Telefonní číslo<input id="sound-pro-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>5 990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-sound-pro">
+      <h2 id="basket-sound-pro">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/sound-pro.png" alt="" width="1536" height="1024"><div><a href="product.html#sound-pro">Techno Sound Pro</a><small>1 ks</small></div><strong>5 990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>5 990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>5 990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="buds-air">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-buds-air">
+      <h2 id="order-buds-air">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="buds-air-first">Jméno<input id="buds-air-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="buds-air-last">Příjmení<input id="buds-air-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="buds-air-email">E-mail<input id="buds-air-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="buds-air-phone">Telefonní číslo<input id="buds-air-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>2 490 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-buds-air">
+      <h2 id="basket-buds-air">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/buds-air.png" alt="" width="1536" height="1024"><div><a href="product.html#buds-air">Techno Buds Air</a><small>1 ks</small></div><strong>2 490 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>2 490 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>2 490 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="charge-65">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-charge-65">
+      <h2 id="order-charge-65">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="charge-65-first">Jméno<input id="charge-65-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="charge-65-last">Příjmení<input id="charge-65-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="charge-65-email">E-mail<input id="charge-65-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="charge-65-phone">Telefonní číslo<input id="charge-65-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>1 190 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-charge-65">
+      <h2 id="basket-charge-65">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/charge-65.png" alt="" width="1536" height="1024"><div><a href="product.html#charge-65">Techno Charge 65W</a><small>1 ks</small></div><strong>1 190 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>1 190 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>1 190 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+<div class="checkout-view" id="power-10">
+  <div class="checkout-layout">
+    <!-- Povinná pole a e-mail ověřuje prohlížeč pomocí required a type=email. Metoda GET otevře stránku s potvrzením. Pole nemají atribut name, aby se kontaktní údaje nepřidávaly do adresy URL. -->
+    <section class="checkout-panel order-panel" aria-labelledby="order-power-10">
+      <h2 id="order-power-10">Kontaktní údaje</h2>
+      <form class="order-form" action="confirmation.html" method="get">
+        <div class="form-grid">
+          <label for="power-10-first">Jméno<input id="power-10-first" type="text" autocomplete="given-name" placeholder="Jan" required></label>
+          <label for="power-10-last">Příjmení<input id="power-10-last" type="text" autocomplete="family-name" placeholder="Novák" required></label>
+          <label for="power-10-email">E-mail<input id="power-10-email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label for="power-10-phone">Telefonní číslo<input id="power-10-phone" type="tel" autocomplete="tel" placeholder="+420 123 456 789" required></label>
+        </div>
+        <div class="order-total"><span>K úhradě</span><strong>990 Kč</strong></div>
+        <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+      </form>
+    </section>
+    <aside class="checkout-panel basket" aria-labelledby="basket-power-10">
+      <h2 id="basket-power-10">Košík</h2><p class="muted">1 produkt</p>
+      <ul class="basket-list">
+        <li><img src="assets/power-10.png" alt="" width="1536" height="1024"><div><a href="product.html#power-10">Techno Power 10K</a><small>1 ks</small></div><strong>990 Kč</strong></li>
+      </ul>
+      <dl class="basket-totals"><div><dt>Zboží</dt><dd>990 Kč</dd></div><div><dt>Doprava</dt><dd>0 Kč</dd></div><div class="grand-total"><dt>Celkem</dt><dd>990 Kč</dd></div></dl>
+      <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+    </aside>
+  </div>
+</div>
+    <div class="checkout-view" id="pad-bundle">
+      <div class="checkout-layout">
+        <section class="checkout-panel order-panel" aria-labelledby="order-pad-bundle">
+          <h2 id="order-pad-bundle">Kontaktní údaje</h2>
+          <form class="order-form" action="confirmation.html" method="get">
+            <div class="form-grid">
+              <label for="pad-bundle-first">Jméno<input id="pad-bundle-first" type="text" autocomplete="given-name" required></label>
+              <label for="pad-bundle-last">Příjmení<input id="pad-bundle-last" type="text" autocomplete="family-name" required></label>
+              <label for="pad-bundle-email">E-mail<input id="pad-bundle-email" type="email" autocomplete="email" required></label>
+              <label for="pad-bundle-phone">Telefonní číslo<input id="pad-bundle-phone" type="tel" autocomplete="tel" required></label>
+            </div>
+            <div class="order-total"><span>K úhradě</span><strong>9&nbsp;980 Kč</strong></div>
+            <button type="submit" class="button button-primary buy-button">Ověřit formulář</button>
+          </form>
+        </section>
+
+        <aside class="checkout-panel basket" aria-labelledby="basket-pad-bundle">
+          <h2 id="basket-pad-bundle">Balíček se sluchátky</h2>
+          <ul class="basket-list">
+            <li>
+              <img src="assets/pad-air.png" alt="" width="1536" height="1024">
+              <div><a href="product.html#pad-air">Techno Pad Air</a><small>1 ks</small></div>
+              <strong>8&nbsp;990 Kč</strong>
+            </li>
+            <li>
+              <img src="assets/power-10.png" alt="" width="1536" height="1024">
+              <div><a href="product.html#power-10">Techno Power 10K</a><small>1 ks</small></div>
+              <strong>990 Kč</strong>
+            </li>
+            <li>
+              <img src="assets/buds-air.png" alt="" width="1536" height="1024">
+              <div><a href="product.html#buds-air">Techno Buds Air</a><small>Dárek k balíčku</small></div>
+              <strong>0 Kč</strong>
+            </li>
+          </ul>
+          <dl class="basket-totals">
+            <div><dt>Zboží</dt><dd>9&nbsp;980 Kč</dd></div>
+            <div><dt>Doprava</dt><dd>0 Kč</dd></div>
+            <div class="grand-total"><dt>Celkem</dt><dd>9&nbsp;980 Kč</dd></div>
+          </dl>
+          <a class="button button-secondary basket-clear" href="#prazdny-kosik">Vyprázdnit košík</a>
+        </aside>
+      </div>
+    </div>
+  </div>
+  <p class="back-link"><a href="catalog.html">← Pokračovat v nákupu</a></p>
+</main>
+<!-- Společná patička. -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__main">
+      <div class="site-footer__brand">
+        <a class="logo" href="index.html" aria-label="Techno – úvodní stránka">techno<span>.</span></a>
+        <p>Telefony, tablety a příslušenství.</p>
+      </div>
+
+      <nav class="site-footer__links" aria-label="Odkazy v patičce">
+        <section>
+          <h2>Produkty</h2>
+          <ul>
+            <li><a href="product.html#nova-x">Techno Ultra</a></li>
+            <li><a href="product.html#nova-fold">Techno Nova Fold</a></li>
+            <li><a href="product.html#pad-air">Techno Pad Air</a></li>
+            <li><a href="product.html#buds-air">Techno Buds Air</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Obchod</h2>
+          <ul>
+            <li><a href="catalog.html">Celý katalog</a></li>
+            <li><a href="index.html#home-promos-title">Akce a novinky</a></li>
+            <li><a href="checkout.html">Košík</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Podpora</h2>
+          <ul>
+            <li><a href="support.html">Centrum podpory</a></li>
+            <li><a href="support.html#dotazy">Nejčastější dotazy</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>O Techno</h2>
+          <ul>
+            <li><a href="about.html#pribeh">Příběh značky</a></li>
+            <li><a href="about.html#about-milestones-title">Milníky</a></li>
+            <li><a href="about.html#about-archive-title">Modely z archivu</a></li>
+          </ul>
+        </section>
+      </nav>
+    </div>
+
+    <div class="site-footer__bottom">
+      <small>© Techno</small>
+      <a href="#zacatek">Zpět nahoru <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

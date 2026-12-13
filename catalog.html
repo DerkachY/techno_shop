@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog – Techno</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Společná hlavička se stejnou navigací na všech stránkách. -->
+<a class="skip-link" href="#main">Přejít na obsah</a>
+<header class="site-header" id="zacatek">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Techno – úvodní stránka">techno<span>.</span></a>
+    <nav class="main-nav" aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="index.html">Domů</a></li>
+        <li><a href="catalog.html" aria-current="page">Katalog</a></li>
+        <li><a href="support.html">Podpora</a></li>
+        <li><a href="about.html">O nás</a></li>
+      </ul>
+    </nav>
+    <a class="cart-link" href="checkout.html">
+      <span class="bag-icon" aria-hidden="true"></span> Košík
+    </a>
+  </div>
+</header>
+<main id="main" class="container catalog-page">
+  <!-- Přepínače jsou prvky formuláře. Selektory :has() a :checked skryjí karty mimo vybranou kategorii. -->
+  <div class="catalog-layout">
+    <h1 class="catalog-title" id="results-title">Katalog</h1>
+    <aside class="filter-panel" aria-label="Filtry katalogu">
+      <fieldset class="filters">
+        <legend>Kategorie</legend>
+        <div class="filters__options">
+          <label><input type="radio" name="category" id="filter-all" checked> Všechny produkty</label>
+          <label><input type="radio" name="category" id="filter-phones"> Chytré telefony</label>
+          <label><input type="radio" name="category" id="filter-tablets"> Tablety</label>
+          <label><input type="radio" name="category" id="filter-audio"> Sluchátka</label>
+          <label><input type="radio" name="category" id="filter-accessories"> Příslušenství</label>
+        </div>
+      </fieldset>
+    </aside>
+    <section class="catalog-results" aria-labelledby="catalog-results-title">
+      <h2 class="visually-hidden" id="catalog-results-title">Výsledky katalogu</h2>
+      <div class="catalog-grid">
+<article class="product-card catalog-card" data-category="phones">
+  <a class="card-media" href="product.html#nova-x" aria-label="Detail produktu – Techno Ultra"><img src="assets/nova-ultra.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Chytré telefony</p>
+    <h3><a href="product.html#nova-x">Techno Ultra</a></h3>
+    <p class="card-spec">6,85″ AMOLED M14 · 256 GB · 5G</p>
+    <p class="card-price"><strong>22 990 Kč</strong> <del>24 990 Kč</del></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#nova-x">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#nova-x">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="phones">
+  <a class="card-media" href="product.html#nova-air" aria-label="Detail produktu – Techno Nova Air"><img src="assets/nova-air.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Chytré telefony</p>
+    <h3><a href="product.html#nova-air">Techno Nova Air</a></h3>
+    <p class="card-spec">6,31″ LTPO OLED · 256 GB · 5G</p>
+    <p class="card-price"><strong>12 990 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#nova-air">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#nova-air">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="phones">
+  <a class="card-media" href="product.html#nova-lite" aria-label="Detail produktu – Techno Nova Lite"><img src="assets/nova-lite.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Chytré telefony</p>
+    <h3><a href="product.html#nova-lite">Techno Nova Lite</a></h3>
+    <p class="card-spec">6,3″ OLED · 256 GB · 5G</p>
+    <p class="card-price"><strong>6 990 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#nova-lite">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#nova-lite">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="phones">
+  <a class="card-media" href="product.html#nova-fold" aria-label="Detail produktu – Techno Nova Fold"><img src="assets/nova-fold.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Chytré telefony</p>
+    <h3><a href="product.html#nova-fold">Techno Nova Fold</a></h3>
+    <p class="card-spec">7,82″ LTPO AMOLED · 512 GB · 5G</p>
+    <p class="card-price"><strong>32 990 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#nova-fold">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#nova-fold">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="phones">
+  <a class="card-media" href="product.html#nova-mini" aria-label="Detail produktu – Techno Nova Mini"><img src="assets/nova-mini.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Chytré telefony</p>
+    <h3><a href="product.html#nova-mini">Techno Nova Mini</a></h3>
+    <p class="card-spec">6,36″ AMOLED · 256 GB · 5G</p>
+    <p class="card-price"><strong>9 990 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#nova-mini">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#nova-mini">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="tablets">
+  <a class="card-media" href="product.html#pad-pro" aria-label="Detail produktu – Techno Pad Pro"><img src="assets/pad-pro.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Tablety</p>
+    <h3><a href="product.html#pad-pro">Techno Pad Pro</a></h3>
+    <p class="card-spec">12,1″ · 256 GB · Wi-Fi</p>
+    <p class="card-price"><strong>15 990 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#pad-pro">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#pad-pro">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="tablets">
+  <a class="card-media" href="product.html#pad-air" aria-label="Detail produktu – Techno Pad Air"><img src="assets/pad-air.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Tablety</p>
+    <h3><a href="product.html#pad-air">Techno Pad Air</a></h3>
+    <p class="card-spec">11″ · 128 GB · Wi-Fi</p>
+    <p class="card-price"><strong>8 990 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#pad-air">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#pad-air">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="tablets">
+  <a class="card-media" href="product.html#pad-mini" aria-label="Detail produktu – Techno Pad Mini"><img src="assets/pad-mini.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Tablety</p>
+    <h3><a href="product.html#pad-mini">Techno Pad Mini</a></h3>
+    <p class="card-spec">8,7″ · 64 GB · Wi-Fi</p>
+    <p class="card-price"><strong>4 990 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#pad-mini">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#pad-mini">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="audio">
+  <a class="card-media" href="product.html#sound-pro" aria-label="Detail produktu – Techno Sound Pro"><img src="assets/sound-pro.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Sluchátka</p>
+    <h3><a href="product.html#sound-pro">Techno Sound Pro</a></h3>
+    <p class="card-spec">Bluetooth · ANC · 50 h</p>
+    <p class="card-price"><strong>5 990 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#sound-pro">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#sound-pro">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="audio">
+  <a class="card-media" href="product.html#buds-air" aria-label="Detail produktu – Techno Buds Air"><img src="assets/buds-air.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Sluchátka</p>
+    <h3><a href="product.html#buds-air">Techno Buds Air</a></h3>
+    <p class="card-spec">TWS · ANC · až 30 h s pouzdrem</p>
+    <p class="card-price"><strong>2 490 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#buds-air">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#buds-air">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="accessories">
+  <a class="card-media" href="product.html#charge-65" aria-label="Detail produktu – Techno Charge 65W"><img src="assets/charge-65.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Příslušenství</p>
+    <h3><a href="product.html#charge-65">Techno Charge 65W</a></h3>
+    <p class="card-spec">USB-C · GaN · 65 W</p>
+    <p class="card-price"><strong>1 190 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#charge-65">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#charge-65">Do košíku</a>
+    </div>
+  </div>
+</article>
+<article class="product-card catalog-card" data-category="accessories">
+  <a class="card-media" href="product.html#power-10" aria-label="Detail produktu – Techno Power 10K"><img src="assets/power-10.png" alt="" width="1536" height="1024" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">Příslušenství</p>
+    <h3><a href="product.html#power-10">Techno Power 10K</a></h3>
+    <p class="card-spec">10 000 mAh · USB-C</p>
+    <p class="card-price"><strong>990 Kč</strong></p>
+    <div class="card-actions">
+      <a class="button button-secondary" href="product.html#power-10">Detail produktu</a>
+      <a class="button button-primary" href="checkout.html#power-10">Do košíku</a>
+    </div>
+  </div>
+</article>
+      </div>
+    </section>
+  </div>
+</main>
+<!-- Společná patička. -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__main">
+      <div class="site-footer__brand">
+        <a class="logo" href="index.html" aria-label="Techno – úvodní stránka">techno<span>.</span></a>
+        <p>Telefony, tablety a příslušenství.</p>
+      </div>
+
+      <nav class="site-footer__links" aria-label="Odkazy v patičce">
+        <section>
+          <h2>Produkty</h2>
+          <ul>
+            <li><a href="product.html#nova-x">Techno Ultra</a></li>
+            <li><a href="product.html#nova-fold">Techno Nova Fold</a></li>
+            <li><a href="product.html#pad-air">Techno Pad Air</a></li>
+            <li><a href="product.html#buds-air">Techno Buds Air</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Obchod</h2>
+          <ul>
+            <li><a href="catalog.html">Celý katalog</a></li>
+            <li><a href="index.html#home-promos-title">Akce a novinky</a></li>
+            <li><a href="checkout.html">Košík</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Podpora</h2>
+          <ul>
+            <li><a href="support.html">Centrum podpory</a></li>
+            <li><a href="support.html#dotazy">Nejčastější dotazy</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>O Techno</h2>
+          <ul>
+            <li><a href="about.html#pribeh">Příběh značky</a></li>
+            <li><a href="about.html#about-milestones-title">Milníky</a></li>
+            <li><a href="about.html#about-archive-title">Modely z archivu</a></li>
+          </ul>
+        </section>
+      </nav>
+    </div>
+
+    <div class="site-footer__bottom">
+      <small>© Techno</small>
+      <a href="#zacatek">Zpět nahoru <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
